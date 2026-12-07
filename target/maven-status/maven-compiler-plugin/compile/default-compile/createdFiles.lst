@@ -10,4 +10,6 @@ sn\isi\bibliotheque\infrastructure\persistence\inmemory\InMemoryEtudiantReposito
 sn\isi\bibliotheque\domain\model\Emprunt.class
 sn\isi\bibliotheque\domain\repository\LivreRepository.class
 sn\isi\bibliotheque\domain\model\BibliothequeMetierException.class
+sn\isi\bibliotheque\application\service\RetourService$ResultatRetour.class
+sn\isi\bibliotheque\application\service\RetourService.class
 sn\isi\bibliotheque\domain\model\EtudiantNonAutoriseException.class
