@@ -1,6 +1,10 @@
 ---
-description: Reviewer Java en lecture seule
+description: Auditeur code Java en lecture seule
 mode: subagent
+permission:
+  edit: deny
+  bash: deny
+  webfetch: deny
 ---
 
 Tu es un reviewer qualite specialise en Java.
