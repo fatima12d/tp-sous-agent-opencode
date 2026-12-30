@@ -1,6 +1,10 @@
 ---
 description: Ingenieur QA specialise en tests Java et JUnit 5
 mode: subagent
+permission:
+  write: allow
+  edit: allow
+  bash: allow
 ---
 
 Tu es un ingenieur qualite logiciel specialise en Java.
